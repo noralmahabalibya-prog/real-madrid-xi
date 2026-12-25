@@ -1,0 +1,103 @@
+/* تشكيلة ريال مدريد التاريخية — بيانات اللاعبين والمدربين */
+window.RMXI = {
+  players: [
+    // حراس المرمى
+    { id: "casillas", name: "إيكر كاسياس", short: "كاسياس", en: "Iker Casillas", pos: ["GK"], years: "1999-2015", num: 1, rating: 97, tag: "القائد" },
+    { id: "courtois", name: "تيبو كورتوا", short: "كورتوا", en: "Thibaut Courtois", pos: ["GK"], years: "2018-", num: 1, rating: 95, tag: "جدار النهائي" },
+    { id: "navas", name: "كيلور نافاس", short: "نافاس", en: "Keylor Navas", pos: ["GK"], years: "2014-2019", num: 25, rating: 91, tag: "بطل الثلاثية" },
+    { id: "buyo", name: "باكو بويو", short: "بويو", en: "Paco Buyo", pos: ["GK"], years: "1986-1997", num: 1, rating: 88, tag: "حارس الخماسية" },
+    { id: "zamora", name: "ريكاردو زامورا", short: "زامورا", en: "Ricardo Zamora", pos: ["GK"], years: "1930-1936", num: 1, rating: 93, tag: "الإلهي" },
+    { id: "illgner", name: "بودو إيلغنر", short: "إيلغنر", en: "Bodo Illgner", pos: ["GK"], years: "1996-2001", num: 1, rating: 87, tag: "بطل السابعة" },
+
+    // أظهرة يمنى
+    { id: "carvajal", name: "داني كارفاخال", short: "كارفاخال", en: "Dani Carvajal", pos: ["RB"], years: "2013-", num: 2, rating: 91, tag: "روح الملكي" },
+    { id: "salgado", name: "ميتشيل سالغادو", short: "سالغادو", en: "Míchel Salgado", pos: ["RB"], years: "1999-2006", num: 2, rating: 88, tag: "الظل" },
+    { id: "chendo", name: "تشيندو", short: "تشيندو", en: "Chendo", pos: ["RB"], years: "1982-1998", num: 2, rating: 87, tag: "وفاء الخماسية" },
+    { id: "arbeloa", name: "ألفارو أربيلوا", short: "أربيلوا", en: "Álvaro Arbeloa", pos: ["RB"], years: "2009-2016", num: 17, rating: 86, tag: "ابن الأكاديمية" },
+    { id: "lucas", name: "لوكاس فاسكيز", short: "لوكاس", en: "Lucas Vázquez", pos: ["RB", "RW"], years: "2015-", num: 17, rating: 86, tag: "الجوكر" },
+
+    // قلوب دفاع
+    { id: "ramos", name: "سيرجيو راموس", short: "راموس", en: "Sergio Ramos", pos: ["CB", "RB"], years: "2005-2021", num: 4, rating: 97, tag: "القائد الأسطوري" },
+    { id: "hierro", name: "فرناندو هييرو", short: "هييرو", en: "Fernando Hierro", pos: ["CB", "CDM"], years: "1989-2003", num: 4, rating: 95, tag: "الصخرة" },
+    { id: "pepe", name: "بيبي", short: "بيبي", en: "Pepe", pos: ["CB"], years: "2007-2017", num: 3, rating: 92, tag: "المحارب" },
+    { id: "sanchis", name: "مانولو سانشيز", short: "سانشيز", en: "Manolo Sanchís", pos: ["CB"], years: "1983-2001", num: 5, rating: 90, tag: "قائد الخماسية" },
+    { id: "varane", name: "رافاييل فاران", short: "فاران", en: "Raphaël Varane", pos: ["CB"], years: "2011-2021", num: 5, rating: 92, tag: "أناقة الدفاع" },
+    { id: "santamaria", name: "خوسيه سانتاماريا", short: "سانتاماريا", en: "José Santamaría", pos: ["CB"], years: "1957-1966", num: 2, rating: 91, tag: "عملاق الخمسينات" },
+    { id: "rudiger", name: "أنطونيو روديغر", short: "روديغر", en: "Antonio Rüdiger", pos: ["CB"], years: "2022-", num: 22, rating: 90, tag: "الصلابة" },
+    { id: "helguera", name: "إيفان هيلغيرا", short: "هيلغيرا", en: "Iván Helguera", pos: ["CB", "CDM"], years: "1999-2007", num: 6, rating: 88, tag: "الهدوء" },
+    { id: "militao", name: "إيدير ميليتاو", short: "ميليتاو", en: "Éder Militão", pos: ["CB"], years: "2019-", num: 3, rating: 89, tag: "القوة" },
+    { id: "nacho", name: "ناتشو", short: "ناتشو", en: "Nacho Fernández", pos: ["CB", "RB"], years: "2012-2024", num: 6, rating: 87, tag: "ابن النادي" },
+    { id: "cannavaro", name: "فابيو كانافارو", short: "كانافارو", en: "Fabio Cannavaro", pos: ["CB"], years: "2006-2009", num: 5, rating: 91, tag: "الكرة الذهبية" },
+
+    // أظهرة يسرى
+    { id: "roberto", name: "روبرتو كارلوس", short: "روبرتو كارلوس", en: "Roberto Carlos", pos: ["LB"], years: "1996-2007", num: 3, rating: 96, tag: "الصاروخ" },
+    { id: "marcelo", name: "مارسيلو", short: "مارسيلو", en: "Marcelo", pos: ["LB"], years: "2007-2022", num: 12, rating: 94, tag: "الساحر البرازيلي" },
+    { id: "camacho", name: "خوسيه أنطونيو كاماتشو", short: "كاماتشو", en: "José Antonio Camacho", pos: ["LB"], years: "1973-1989", num: 3, rating: 90, tag: "القتالية" },
+    { id: "breitner", name: "بول برايتنر", short: "برايتنر", en: "Paul Breitner", pos: ["LB", "CM"], years: "1974-1977", num: 3, rating: 88, tag: "الألماني" },
+    { id: "mendy", name: "فيرلاند ميندي", short: "ميندي", en: "Ferland Mendy", pos: ["LB"], years: "2019-", num: 23, rating: 86, tag: "السرعة" },
+    { id: "gordillo", name: "رافائيل غورديلو", short: "غورديلو", en: "Rafael Gordillo", pos: ["LB", "LM"], years: "1985-1992", num: 3, rating: 87, tag: "الجناح الأيسر" },
+
+    // وسط
+    { id: "zidane", name: "زين الدين زيدان", short: "زيدان", en: "Zinedine Zidane", pos: ["CAM", "CM"], years: "2001-2006", num: 5, rating: 98, tag: "المايسترو" },
+    { id: "modric", name: "لوكا مودريتش", short: "مودريتش", en: "Luka Modrić", pos: ["CM", "CAM"], years: "2012-2025", num: 10, rating: 97, tag: "الكرة الذهبية" },
+    { id: "kroos", name: "توني كروس", short: "كروس", en: "Toni Kroos", pos: ["CM", "CDM"], years: "2014-2024", num: 8, rating: 96, tag: "دقة التمرير" },
+    { id: "distefano", name: "ألفريدو دي ستيفانو", short: "دي ستيفانو", en: "Alfredo Di Stéfano", pos: ["ST", "CAM", "CM"], years: "1953-1964", num: 9, rating: 99, tag: "السهم الأشقر" },
+    { id: "casemiro", name: "كاسيميرو", short: "كاسيميرو", en: "Casemiro", pos: ["CDM"], years: "2013-2022", num: 14, rating: 92, tag: "الدرع" },
+    { id: "redondo", name: "فرناندو ريدوندو", short: "ريدوندو", en: "Fernando Redondo", pos: ["CDM", "CM"], years: "1994-2000", num: 6, rating: 93, tag: "الأناقة" },
+    { id: "makelele", name: "كلود ماكيليلي", short: "ماكيليلي", en: "Claude Makélélé", pos: ["CDM"], years: "2000-2003", num: 24, rating: 91, tag: "محور الارتكاز" },
+    { id: "alonso", name: "تشابي ألونسو", short: "تشابي ألونسو", en: "Xabi Alonso", pos: ["CDM", "CM"], years: "2009-2014", num: 14, rating: 93, tag: "العقل" },
+    { id: "pirri", name: "بيري", short: "بيري", en: "Pirri", pos: ["CM", "CAM"], years: "1964-1980", num: 4, rating: 90, tag: "قلب الوسط" },
+    { id: "guti", name: "غوتي", short: "غوتي", en: "Guti", pos: ["CAM", "CM"], years: "1995-2010", num: 14, rating: 90, tag: "اللمسة الأخيرة" },
+    { id: "valverde", name: "فيديريكو فالفيردي", short: "فالفيردي", en: "Federico Valverde", pos: ["CM", "RM"], years: "2018-", num: 8, rating: 91, tag: "الصقر" },
+    { id: "bellingham", name: "جود بيلينغهام", short: "بيلينغهام", en: "Jude Bellingham", pos: ["CAM", "CM"], years: "2023-", num: 5, rating: 93, tag: "الجوهرة" },
+    { id: "ozil", name: "مسعود أوزيل", short: "أوزيل", en: "Mesut Özil", pos: ["CAM"], years: "2010-2013", num: 10, rating: 91, tag: "صانع الألعاب" },
+    { id: "isco", name: "إيسكو", short: "إيسكو", en: "Isco", pos: ["CAM", "CM"], years: "2013-2022", num: 22, rating: 89, tag: "المهارة" },
+    { id: "dimaria", name: "أنخيل دي ماريا", short: "دي ماريا", en: "Ángel Di María", pos: ["RW", "RM", "CAM"], years: "2010-2014", num: 22, rating: 90, tag: "الفانتاسيستا" },
+    { id: "seedorf", name: "كلارنس سيدورف", short: "سيدورف", en: "Clarence Seedorf", pos: ["CM", "CAM"], years: "1996-1999", num: 10, rating: 91, tag: "القوة والفن" },
+    { id: "michel", name: "ميتشيل", short: "ميتشيل", en: "Míchel", pos: ["CM", "RM", "RW"], years: "1982-1996", num: 8, rating: 89, tag: "الخماسية" },
+    { id: "kopa", name: "ريموند كوبا", short: "كوبا", en: "Raymond Kopa", pos: ["RW", "CAM"], years: "1956-1959", num: 11, rating: 90, tag: "الكرة الذهبية" },
+    { id: "tchouameni", name: "أوريليان تشواميني", short: "تشواميني", en: "Aurélien Tchouaméni", pos: ["CDM", "CM"], years: "2022-", num: 14, rating: 87, tag: "المستقبل" },
+    { id: "camavinga", name: "إدواردو كامافينغا", short: "كامافينغا", en: "Eduardo Camavinga", pos: ["CM", "CDM", "LB"], years: "2021-", num: 6, rating: 88, tag: "الدينامو" },
+    { id: "beckham", name: "دافيد بيكهام", short: "بيكهام", en: "David Beckham", pos: ["RM", "CM", "RW"], years: "2003-2007", num: 23, rating: 91, tag: "العرضيات" },
+    { id: "kaka", name: "كاكا", short: "كاكا", en: "Kaká", pos: ["CAM"], years: "2009-2013", num: 8, rating: 90, tag: "الكرة الذهبية" },
+    { id: "laudrup", name: "ميكائيل لاودروب", short: "لاودروب", en: "Michael Laudrup", pos: ["CAM", "RW"], years: "1994-1996", num: 10, rating: 91, tag: "العبقري" },
+    { id: "delbosque", name: "فيسنتي ديل بوسكي", short: "ديل بوسكي", en: "Vicente del Bosque", pos: ["CDM", "CM"], years: "1968-1984", num: 6, rating: 86, tag: "لاعب ثم مدرب" },
+    { id: "mcmmanaman", name: "ستيف ماكمانامان", short: "ماكمانامان", en: "Steve McManaman", pos: ["RW", "RM", "CM"], years: "1999-2003", num: 8, rating: 87, tag: "السابعة والثامنة" },
+
+    // هجوم
+    { id: "cristiano", name: "كريستيانو رونالدو", short: "كريستيانو", en: "Cristiano Ronaldo", pos: ["LW", "ST", "RW"], years: "2009-2018", num: 7, rating: 99, tag: "الهداف التاريخي" },
+    { id: "benzema", name: "كريم بنزيما", short: "بنزيما", en: "Karim Benzema", pos: ["ST"], years: "2009-2023", num: 9, rating: 96, tag: "الكرة الذهبية" },
+    { id: "raul", name: "راؤول غونزاليس", short: "راؤول", en: "Raúl González", pos: ["ST", "CAM"], years: "1994-2010", num: 7, rating: 97, tag: "القائد" },
+    { id: "puskas", name: "فيرينتس بوشكاش", short: "بوشكاش", en: "Ferenc Puskás", pos: ["ST", "LW"], years: "1958-1966", num: 10, rating: 97, tag: "المدفع" },
+    { id: "gento", name: "باكو خينتو", short: "خينتو", en: "Paco Gento", pos: ["LW"], years: "1953-1971", num: 11, rating: 95, tag: "ست بطولات أوروبية" },
+    { id: "r9", name: "رونالدو الظاهرة", short: "الظاهرة", en: "Ronaldo Nazário", pos: ["ST"], years: "2002-2007", num: 9, rating: 96, tag: "الظاهرة" },
+    { id: "bale", name: "غاريث بيل", short: "بيل", en: "Gareth Bale", pos: ["RW", "LW", "ST"], years: "2013-2022", num: 11, rating: 93, tag: "هدف كييف" },
+    { id: "figo", name: "لويس فيغو", short: "فيغو", en: "Luís Figo", pos: ["RW"], years: "2000-2005", num: 10, rating: 94, tag: "الغلاكتيكوس" },
+    { id: "vini", name: "فينيسيوس جونيور", short: "فينيسيوس", en: "Vinícius Júnior", pos: ["LW", "ST"], years: "2018-", num: 7, rating: 93, tag: "الراقص" },
+    { id: "hugo", name: "هوغو سانشيز", short: "هوغو سانشيز", en: "Hugo Sánchez", pos: ["ST"], years: "1985-1992", num: 9, rating: 94, tag: "المقصية" },
+    { id: "butra", name: "إيميليو بوتراغينيو", short: "بوتراغينيو", en: "Emilio Butragueño", pos: ["ST", "CAM"], years: "1984-1995", num: 7, rating: 92, tag: "النسر" },
+    { id: "santillana", name: "سانتيانا", short: "سانتيانا", en: "Santillana", pos: ["ST"], years: "1971-1988", num: 9, rating: 90, tag: "رأسية الأساطير" },
+    { id: "amancio", name: "أمانسيو أمارو", short: "أمانسيو", en: "Amancio Amaro", pos: ["RW", "ST"], years: "1962-1976", num: 7, rating: 91, tag: "الساحر" },
+    { id: "rvn", name: "رود فان نيستلروي", short: "فان نيستلروي", en: "Ruud van Nistelrooy", pos: ["ST"], years: "2006-2009", num: 17, rating: 90, tag: "القناص" },
+    { id: "rodrygo", name: "رودريغو", short: "رودريغو", en: "Rodrygo", pos: ["RW", "LW", "ST"], years: "2019-", num: 11, rating: 88, tag: "رجل الليالي الكبيرة" },
+    { id: "mbappe", name: "كيليان مبابي", short: "مبابي", short2: "", en: "Kylian Mbappé", pos: ["ST", "LW"], years: "2024-", num: 9, rating: 95, tag: "السرعة" },
+    { id: "juanito", name: "خوانيتو", short: "خوانيتو", en: "Juanito", pos: ["RW", "ST"], years: "1977-1987", num: 7, rating: 89, tag: "الروح" },
+    { id: "suker", name: "دافور شوكر", short: "شوكر", en: "Davor Šuker", pos: ["ST"], years: "1996-1999", num: 9, rating: 88, tag: "السابعة" },
+    { id: "mijatovic", name: "بريدراغ مياتوفيتش", short: "مياتوفيتش", en: "Predrag Mijatović", pos: ["ST", "CAM"], years: "1996-1999", num: 8, rating: 89, tag: "هدف السابعة" },
+    { id: "morientes", name: "فرناندو مورينتس", short: "مورينتس", en: "Fernando Morientes", pos: ["ST"], years: "1997-2005", num: 9, rating: 89, tag: "الهداف" },
+    { id: "robben", name: "آرين روبن", short: "روبن", en: "Arjen Robben", pos: ["LW", "RW"], years: "2007-2009", num: 11, rating: 90, tag: "القطرية" },
+    { id: "valdano", name: "خورخي فالدانو", short: "فالدانو", en: "Jorge Valdano", pos: ["ST", "LW"], years: "1984-1987", num: 11, rating: 88, tag: "المفكر" }
+  ],
+  coaches: [
+    { id: "ancelotti", name: "كارلو أنشيلوتي", short: "أنشيلوتي", en: "Carlo Ancelotti", years: "2013-2015 · 2021-2025", rating: 96, tag: "سيد دوري الأبطال" },
+    { id: "zidane_c", name: "زين الدين زيدان", short: "زيدان", en: "Zinedine Zidane", years: "2016-2018 · 2019-2021", rating: 97, tag: "ثلاثية أوروبا" },
+    { id: "munoz", name: "ميغيل مونيوز", short: "مونيوز", en: "Miguel Muñoz", years: "1960-1974", rating: 95, tag: "لاعب ومدرب الأبطال" },
+    { id: "delbosque_c", name: "فيسنتي ديل بوسكي", short: "ديل بوسكي", en: "Vicente del Bosque", years: "1999-2003", rating: 94, tag: "بطولتان أوروبيتان" },
+    { id: "mourinho", name: "جوزيه مورينيو", short: "مورينيو", en: "José Mourinho", years: "2010-2013", rating: 91, tag: "رقم الليغا القياسي" },
+    { id: "capello", name: "فابيو كابيلو", short: "كابيلو", en: "Fabio Capello", years: "1996-1997 · 2006-2007", rating: 90, tag: "بطلا دوري" },
+    { id: "heynckes", name: "يوب هاينكس", short: "هاينكس", en: "Jupp Heynckes", years: "1997-1998", rating: 92, tag: "السابعة" },
+    { id: "beenhakker", name: "ليو بينهاكر", short: "بينهاكر", en: "Leo Beenhakker", years: "1986-1989 · 1992", rating: 89, tag: "مدرب الخماسية" },
+    { id: "villalonga", name: "خوسيه فيلالونغا", short: "فيلالونغا", en: "José Villalonga", years: "1954-1957", rating: 93, tag: "أول بطولتين أوروبيتين" },
+    { id: "molowny", name: "لويس مولوني", short: "مولوني", en: "Luis Molowny", years: "1974 · 1977-1979 · 1982 · 1985-1986", rating: 88, tag: "رجل الإنقاذ" }
+  ]
+};

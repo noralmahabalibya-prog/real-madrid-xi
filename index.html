@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>تشكيلة ريال مدريد التاريخية</title>
+  <meta name="description" content="اختر أفضل 11 لاعب في تاريخ ريال مدريد، اختر مدربك، واعرف قوة تشكيلتك من 100." />
+  <meta name="theme-color" content="#07111f" />
+  <meta property="og:title" content="تشكيلة ريال مدريد التاريخية" />
+  <meta property="og:description" content="سو تشكيلتك التاريخية لريال مدريد وخل الموقع يحسب قوتها من 100." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <header class="hero">
+    <div class="crest" aria-hidden="true">
+      <svg viewBox="0 0 64 64" width="54" height="54">
+        <circle cx="32" cy="34" r="26" fill="#0b1c36" stroke="#e4c36a" stroke-width="2.4"/>
+        <path d="M18 22 L24 14 L32 20 L40 14 L46 22 L42 26 L22 26 Z" fill="#e4c36a"/>
+        <text x="32" y="46" text-anchor="middle" font-family="Cairo, sans-serif" font-size="16" font-weight="800" fill="#f7f4ea">RM</text>
+      </svg>
+    </div>
+    <div>
+      <p class="eyebrow">HALA MADRID</p>
+      <h1>تشكيلة ريال مدريد التاريخية</h1>
+      <p class="sub">اختر أفضل 11 لاعب في تاريخ الملكي، اختر مدربك، وخلّ الموقع يحسب قوة تشكيلتك من 100.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="toolbar" aria-label="أدوات التشكيلة">
+      <div class="formations" id="formations" role="tablist" aria-label="اختيار الخطة"></div>
+      <div class="actions">
+        <button type="button" class="btn gold" id="btnRandom">تشكيلة عشوائية</button>
+        <button type="button" class="btn ghost" id="btnClear">مسح</button>
+      </div>
+    </section>
+
+    <p class="progress" id="progress">اخترت 0 من 11 لاعباً · المدرب لم يُختر</p>
+
+    <section class="pitch-shell">
+      <div class="pitch" id="pitch" dir="ltr" aria-label="ملعب التشكيلة"></div>
+    </section>
+
+    <button type="button" class="coach-slot" id="coachSlot">
+      <span class="coach-kicker">المدرب</span>
+      <span class="coach-name" id="coachName">اختر المدرب</span>
+      <span class="coach-meta" id="coachMeta">اضغط للاختيار من مدربي ريال مدريد</span>
+    </button>
+
+    <section class="rating hidden" id="rating" aria-live="polite">
+      <div class="rating-top">
+        <div>
+          <p class="eyebrow">تقييم التشكيلة</p>
+          <h2 id="tierTitle">—</h2>
+        </div>
+        <div class="score-ring" id="scoreRing">
+          <strong id="overallScore">—</strong>
+          <span>/100</span>
+        </div>
+      </div>
+      <div class="bars" id="bars"></div>
+      <p class="chem-note" id="chemNote"></p>
+      <div class="share-row">
+        <button type="button" class="btn gold" id="btnDownload">حفظ صورة التشكيلة</button>
+        <button type="button" class="btn xbtn" id="btnShare">مشاركة على X</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>صُنع بواسطة <a href="https://x.com/Alaadin32" target="_blank" rel="noopener">@Alaadin32</a></p>
+    <a class="tg" href="https://t.me/Alaadin32" target="_blank" rel="noopener">اشترك في قناة @Alaadin32 على تيليجرام</a>
+  </footer>
+
+  <div class="modal hidden" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow" id="modalKicker">اختيار لاعب</p>
+          <h2 id="modalTitle">اختر لاعباً</h2>
+        </div>
+        <button type="button" class="icon-btn" id="modalClose" aria-label="إغلاق">✕</button>
+      </div>
+      <label class="search">
+        <span class="sr">بحث</span>
+        <input id="search" type="search" placeholder="ابحث بالاسم... مثال: زيدان أو Modric" autocomplete="off" />
+      </label>
+      <div class="filters" id="eraFilters"></div>
+      <div class="filters" id="posFilters"></div>
+      <label class="toggle">
+        <input type="checkbox" id="showAll" />
+        <span>إظهار كل اللاعبين</span>
+      </label>
+      <div class="plist" id="plist"></div>
+    </div>
+  </div>
+
+  <canvas id="shareCanvas" class="sr" width="1080" height="1620" aria-hidden="true"></canvas>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
